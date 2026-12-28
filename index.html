@@ -56,15 +56,32 @@ footer{background:var(--navy);color:#c3d0e0;padding:56px 0}
 footer h2{color:#fff}
 @media(max-width:760px){.hero .wrap,.split{grid-template-columns:1fr}section{padding:48px 0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}figure img{transition:none}figure:hover img{transform:none}}
+/* low-key */
+:root{--paper:#fafaf9;--line:#e6e6e3;--navy:#1f242b;--accent:#8a939e;--link:#3d4650}
+body{font-size:16px}
+.hero,.hero::before{background:var(--navy)}
+.hero::before{display:none}
+.hero .wrap{padding-top:48px;padding-bottom:48px}
+h1{font-size:clamp(1.8rem,4vw,2.4rem);font-weight:600;letter-spacing:0;line-height:1.2}
+h2{font-size:1.5rem;font-weight:600;letter-spacing:0}
+h2::before{display:none}
+h3{font-size:1.05rem}
+.hero p,.lead{font-size:1rem}
+.hero img,figure{box-shadow:none}
+.btn{background:none;color:var(--ink);border:1px solid var(--line);font-weight:500}
+.hero .btn,footer .btn{color:#fff;border-color:#ffffff44}
+.steps div{border-top-width:1px}
+figure:hover img{transform:none}
+section{padding:48px 0}
 </style>
 </head>
 <body>
 <nav class="top"><div class="wrap"><a href="#home">Taras Bodnar</a><a href="#claw">Drone claw</a><a href="#wheelchair">Wheelchair</a><a href="#truck">Wind truck</a><a href="#about">About</a></div></nav>
 <header class="hero" id="home"><div class="wrap">
   <div>
-    <h1>Taras<br>Bodnar</h1>
-    <p>First-year Mechanical Engineering student at the University of Guelph, looking for a summer 2027 internship.</p>
-    <a class="btn" href="#claw">See my work</a><a class="btn ghost" href="mailto:tarasbod24@gmail.com">Email me</a>
+    <h1>Taras Bodnar</h1>
+    <p>First-year mechanical engineering student at the University of Guelph.</p>
+    <a class="btn" href="#claw">Projects</a><a class="btn ghost" href="mailto:tarasbod24@gmail.com">Email</a>
   </div>
   <img src="claw-assembly.jpg" alt="SolidWorks render of the four-finger drone claw I modelled">
 </div></header>
@@ -73,8 +90,8 @@ footer h2{color:#fff}
 <section id="claw"><div class="wrap">
   <h2>Drone egg-pickup claw</h2>
   <p class="meta">Aerospace Club design team, fall 2026 · SolidWorks</p>
-  <p class="lead">Our team is building a drone for Aerial Evolution's student competition: it picks up an egg and carries it back. I am on the custom claw sub-team, and I modelled the whole claw in SolidWorks myself.</p>
-  <ul class="stats"><li><b>4</b>curved fingers</li><li><b>8</b>connector links to a central hub</li><li><b>12</b>M2 bolts and nuts</li></ul>
+  <p class="lead">Our team is building a drone for Aerial Evolution's student competition: it picks up an egg and carries it back. I am on the custom claw sub-team, and I modelled the claw in SolidWorks.</p>
+  <p>It has four curved fingers, eight connector links to a central hub and M2 hardware.</p>
   <p>A separate mount attaches the claw to the drone.</p>
   <figure class="wide"><img src="claw.jpg" alt="Isometric, side and bottom views of a four-finger claw assembly"><figcaption>Version 3 assembly: isometric, side and bottom views (rendered from the STL export).</figcaption></figure>
   <div class="grid"><figure class=""><img src="claw-finger.jpg" alt="Dimensioned SolidWorks sketch of one curved claw finger"><figcaption>Dimensioned sketch of one finger.</figcaption></figure><figure class=""><img src="claw-hub.jpg" alt="SolidWorks render of the claw bottom hub and centre shaft"><figcaption>Work in progress: the bottom hub and centre shaft (October 2026).</figcaption></figure><figure class=""><img src="claw-early.jpg" alt="Earlier claw assembly in SolidWorks"><figcaption>An earlier assembly, October 2026.</figcaption></figure></div>
@@ -82,7 +99,7 @@ footer h2{color:#fff}
 
 <section id="wheelchair"><div class="wrap">
   <h2>Teddy bear wheelchair</h2>
-  <p class="meta">ENGG*1100 design project, fall 2026 · team of six · I was team lead</p>
+  <p class="meta">ENGG*1100 design project, fall 2026 · team of six · team lead</p>
   <p class="lead">A small powered wheelchair that carries a teddy bear over a course with a ramp and drops an item into a recycling bin. It has a three-wheel Meccano chassis with a DC motor and pulley drive, an Arduino, an ultrasonic sensor and a servo that tips a cup.</p>
   <div class="split"><figure class="photo"><img src="chair-front.jpg" alt="Finished wheelchair with the bear seat and delivery cup, front view"><figcaption>Final build.</figcaption></figure><div><h3>My part</h3><ul>
     <li>Ran weekly meetings, assigned tasks and made the work breakdown structure</li>
@@ -110,7 +127,7 @@ footer h2{color:#fff}
 
 </main>
 <footer><div class="wrap">
-  <h2>Get in touch</h2>
+  <h2>Contact</h2>
   <a class="btn" href="mailto:tarasbod24@gmail.com">tarasbod24@gmail.com</a><a class="btn ghost" href="https://linkedin.com/in/taras-bodnar-2629a5349">LinkedIn</a>
 </div></footer>
 <dialog aria-label="Enlarged image"><form method="dialog"><button style="all:unset" aria-label="Close"><img alt=""></button></form></dialog>
